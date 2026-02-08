@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For CHOTUSS ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #0f1020, #1b1c3a);
+      color: #fffaf5;
+      overflow-x: hidden;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 80px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Landing */
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero button {
+      padding: 14px 30px;
+      font-size: 1rem;
+      border-radius: 30px;
+      border: none;
+      background: #e6a8b8;
+      color: #0f1020;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .hero button:hover {
+      transform: scale(1.05);
+    }
+
+    /* Love Letter */
+    .letter {
+      background: #fffaf5;
+      color: #0f1020;
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 700px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+
+    .letter p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .photo {
+      background: #fff;
+      padding: 10px;
+      border-radius: 12px;
+      transform: rotate(-2deg);
+      transition: 0.3s;
+    }
+
+    .photo:hover {
+      transform: rotate(0deg) scale(1.05);
+    }
+
+    .photo img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .photo span {
+      font-family: 'Pacifico', cursive;
+      color: #e6a8b8;
+      display: block;
+      margin-top: 8px;
+    }
+
+    /* Timeline */
+    .timeline {
+      max-width: 700px;
+      width: 100%;
+    }
+
+    .moment {
+      margin-bottom: 30px;
+      padding: 20px;
+      border-left: 3px solid #e6a8b8;
+      text-align: left;
+    }
+
+    /* Final */
+    .final h1 {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+    }
+
+    .final button {
+      padding: 16px 36px;
+      border-radius: 40px;
+      font-size: 1.2rem;
+      border: none;
+      background: #f6c1cc;
+      color: #0f1020;
+      cursor: pointer;
+    }
+
+    footer {
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Landing -->
+  <section class="hero">
+    <h1>Hey love… 💗</h1>
+    <p>I made this just for you</p>
+    <br>
+    <button onclick="scrollToSection('letter')">Come closer 💌</button>
+  </section>
+
+  <!-- Love Letter -->
+  <section id="letter">
+    <div class="letter">
+      <h2>My Heart 💖</h2>
+      <br>
+      <p>
+        Dear CHOTTUU,<br><br>
+        Loving you is my favorite thing in the world.
+        You are my calm, my chaos, my safe place.
+        This little website exists because my heart needed
+        somewhere to put everything I feel for you.
+        <br><br>
+        Happy Valentine’s Day, my love.
+      </p>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section>
+    <h2>Us 📸</h2>
+    <br>
+    <div class="gallery">
+      <div class="photo">
+        <img src=""C:\Users\USER\OneDrive\Pictures\whatsapp\photo1.jpg.jpeg"" alt="">
+        <span>My favorite smile</span>
+      </div>
+      <div class="photo">
+        <img src=""C:\Users\USER\OneDrive\Pictures\whatsapp\photo2.jpg.jpeg"" alt="">
+        <span>This moment 💕</span>
+      </div>
+      <div class="photo">
+        <img src=""C:\Users\USER\OneDrive\Pictures\whatsapp\photo3.jpg.jpeg"" alt="">
+        <span>Forever energy</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section>
+    <h2>Our Story 🌙</h2>
+    <br>
+    <div class="timeline">
+      <div class="moment">✨ The day we met</div>
+      <div class="moment">💬 Endless conversations</div>
+      <div class="moment">❤️ Falling without realizing</div>
+      <div class="moment">🌹 This Valentine’s Day</div>
+    </div>
+  </section>
+
+  <!-- Final -->
+  <section class="final">
+    <h1>Will you be my Valentine? ❤️</h1>
+    <button onclick="alert('I knew you would say yes 💘')">Yes, always 💕</button>
+  </section>
+
+  <footer>
+    Made with love by me, for you 💌
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
